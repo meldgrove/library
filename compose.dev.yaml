@@ -42,7 +42,7 @@ services:
   # An S3-compatible server for trying the S3 storage driver. The tests
   # create their bucket; MinIO no longer publishes images.
   s3:
-    image: rustfs/rustfs:1.0.5
+    image: rustfs/rustfs:1.0.7
     command: ["/data"]
     environment:
       RUSTFS_ACCESS_KEY: library
